@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-02T17:22:06.574877Z",
+  "updated_at": "2026-12-02T18:00:01.869281Z",
   "window_min_lag_days": 5,
   "n_points": {
-    "temp": 47364,
-    "rain": 20197,
-    "cloud": 22230
+    "temp": 47370,
+    "rain": 20200,
+    "cloud": 22233
   },
   "mse": {
-    "temperature_c": 16.592637563064244,
-    "rain_mm_per_h": 0.11068210095665619,
-    "cloudcover_pct": 1786.060976635651
+    "temperature_c": 16.591860851106382,
+    "rain_mm_per_h": 0.11066621012606645,
+    "cloudcover_pct": 1785.8798562356922
   }
 }
