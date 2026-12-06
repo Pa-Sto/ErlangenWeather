@@ -6,10 +6,10 @@
   "start_time": "2026-12-05T23:00:00",
   "forecast_day": "2026-12-06",
   "forecast_day_name": "Sunday",
-  "generated_at": "2026-12-06T03:09:12Z",
-  "max_temp_c": 2.60353946685791,
+  "generated_at": "2026-12-06T03:41:46Z",
+  "max_temp_c": 2.603539228439331,
   "max_time": "2026-12-07T16:00:00",
   "min_temp_c": -1.563564658164978,
   "min_time": "2026-12-06T07:00:00",
-  "mean_temp_c": 0.2701872405078676
+  "mean_temp_c": 0.27018722063965267
 }
