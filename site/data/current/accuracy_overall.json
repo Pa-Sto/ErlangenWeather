@@ -1,6 +1,6 @@
 {
   "accuracy_percent": 12.416557626017365,
   "n_days": 419,
-  "updated_at": "2026-12-07T03:15:41Z",
+  "updated_at": "2026-12-07T04:00:11Z",
   "definition": "100*(1 - MSE_model/MSE_persistence) clipped to [0,100]"
 }
