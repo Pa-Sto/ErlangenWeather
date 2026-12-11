@@ -3,13 +3,13 @@
   "lon": 11.0,
   "units": "C",
   "horizon_hours": 72,
-  "start_time": "2026-12-09T23:00:00",
-  "forecast_day": "2026-12-10",
-  "forecast_day_name": "Thursday",
-  "generated_at": "2026-12-10T11:03:41Z",
-  "max_temp_c": 1.3870625495910645,
-  "max_time": "2026-12-10T16:00:00",
-  "min_temp_c": -1.1934934854507446,
-  "min_time": "2026-12-12T06:00:00",
-  "mean_temp_c": -0.04343702271580696
+  "start_time": "2026-12-10T23:00:00",
+  "forecast_day": "2026-12-11",
+  "forecast_day_name": "Friday",
+  "generated_at": "2026-12-11T11:30:18Z",
+  "max_temp_c": 1.484238862991333,
+  "max_time": "2026-12-11T16:00:00",
+  "min_temp_c": -1.2428040504455566,
+  "min_time": "2026-12-13T06:00:00",
+  "mean_temp_c": -0.025181265340911016
 }
