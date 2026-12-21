@@ -4343,3 +4343,14 @@
 - **overall_accuracy**: 12.215072730987286
 - **commit**: f61c481904e3d8aa0560f9d481bcaac3be8aaff2
 - **branch**: main
+
+### 2026-12-21T01:04:23Z — predict
+
+- **source**: forecast
+- **targets**: ["temperature_2m", "rain", "cloudcover"]
+- **seq_days**: 10
+- **label_days**: 3
+- **horizon_hours**: 72
+- **overall_accuracy**: 12.274505827312677
+- **commit**: 9ba22c4157b690e61a1f7896795782dd72c75f76
+- **branch**: main
